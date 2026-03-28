@@ -1,0 +1,18 @@
+[project]
+name = "crypto-strategy-lib"
+version = "0.1.0"
+description = "Shared trading strategy library — pure computation, zero external dependencies"
+requires-python = ">=3.11"
+dependencies = []
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["crypto_strategy_lib*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_functions = ["test_*"]
